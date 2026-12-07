@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Pak Call Recorder</string>
+    <string name="channel_recording_name">Active Call Recording</string>
+    <string name="channel_recording_desc">Visible indicator shown whenever audio capture is active</string>
+    <string name="channel_backup_name">Cloud Backup Progress</string>
+    <string name="channel_backup_desc">Progress and status notifications for Google Drive backups</string>
+    <string name="notif_recording_title">Pak Call Recorder Active</string>
+    <string name="notif_recording_subtitle">Recording in progress • Encrypted local storage</string>
+    <string name="notif_stop_action">Stop Recording</string>
+    <string name="privacy_policy_summary">Pak Call Recorder stores audio strictly in app-private encrypted storage using AES-256-GCM. It never records secretly, always displays a visible notification during capture, never uses AccessibilityService or hidden APIs, and only uploads recordings to your personal Google Drive folder when you explicitly sign in and authorize backup.</string>
+</resources>

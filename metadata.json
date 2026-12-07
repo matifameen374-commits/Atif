@@ -1,0 +1,6 @@
+{
+  "name": "Pak Call Recorder",
+  "description": "Privacy-first Android call recording manager with capability detection, encrypted local storage, and Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
